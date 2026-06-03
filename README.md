@@ -3,6 +3,10 @@
 ## 📌 Project Overview
 This project focuses on analyzing insurance claims data to detect, monitor, and mitigate fraudulent activities. The operational dashboard provides actionable insights into fraud rates, claim distributions, and key risk metrics to support management in data-driven decision-making.
 
+## 🚀 Live Interactive Dashboard
+You can interact directly with this dashboard (change filters, view real-time data, etc.) via the link below:
+[![Open in Looker Studio]([https://datastudio.google.com/s/mRz5Zaw3KlI])
+
 ## 🔑 Key Features & Metrics
 * **Total Transactions:** Monitors the overall volume of claims (1,000 transactions analyzed).
 * **Fraud Detection Rate:** Tracks total fraud cases (51 cases) and the percentage of fraud rate (5.10%).
